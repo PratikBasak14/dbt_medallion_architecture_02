@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: stg_shipments
+    description: "Cleaned shipment info"
+    columns:
+      - name: shipment_id
+        description: "The PK"
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_suppliers
+    description: "Cleaned supplier info"
+    columns:
+      - name: supplier_id
+        tests:
+          - unique
+          - not_null
+      - name: medicine_name
+        tests:
+          - not_null
+          - dbt_utils.not_empty_string

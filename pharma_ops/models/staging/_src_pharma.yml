@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: pharma_source
+    database: pharma_db
+    schema: bronze
+    tables:
+      - name: shipments_raw
+      - name: suppliers_raw
